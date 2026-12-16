@@ -8,9 +8,7 @@
   <a href="https://github.com/Ayberkvrk?tab=repositories">Repositories</a>
 </p>
 
-<p align="center">
-  I build backend services and make sure they hold up: automated tests, CI on every push and load tests with real numbers.
-</p>
+<p align="center">Open to <b>junior</b> and <b>part-time</b> backend opportunities.</p>
 
 ---
 
