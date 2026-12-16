@@ -29,6 +29,8 @@
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" />
+  <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" />
+  <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
   <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
@@ -38,13 +40,13 @@
 
 | Project | What it is | Stack |
 |---|---|---|
-| [db-pool-autoscaling-demo](https://github.com/Ayberkvrk/db-pool-autoscaling-demo) | Watches a database connection pool and scales backends behind a load balancer | FastAPI · SQLAlchemy · PostgreSQL · Docker |
-| [odak-task-manager](https://github.com/Ayberkvrk/odak-task-manager) | Full-stack task manager with accounts, categories, reminders and PWA support | Node.js · Express · Supabase · Docker |
+| [db-pool-autoscaling-demo](https://github.com/Ayberkvrk/db-pool-autoscaling-demo) | Watches a database connection pool and scales backends behind a load balancer. Tested with pytest and GitHub Actions | FastAPI · SQLAlchemy · PostgreSQL · Docker · pytest |
+| [odak-task-manager](https://github.com/Ayberkvrk/odak-task-manager) | Full-stack task manager with accounts, categories, reminders and PWA support. API tests run in CI | Node.js · Express · Supabase · Docker |
 | [Zippey](https://zippey.vercel.app) | Website speed and security checker (private repository) | FastAPI · Supabase · Docker |
 
 ## 📚 Currently learning
 
-- Writing automated tests with pytest
+- Writing better automated tests (pytest, Node test runner) and running them in CI
 - Designing clean REST APIs
 
 ## 📫 Contact
