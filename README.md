@@ -3,10 +3,12 @@
 <h3 align="center">Computer Programming Student | Backend Developer</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ayberkkivrak"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:ayberk_kivrak@hotmail.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Open_to-junior_%26_part--time_roles-2ea44f?style=for-the-badge" alt="Open to junior and part-time roles" />
+  <a href="https://www.linkedin.com/in/ayberkkivrak">LinkedIn</a> ·
+  <a href="mailto:ayberk_kivrak@hotmail.com">Email</a> ·
+  <a href="https://github.com/Ayberkvrk?tab=repositories">Repositories</a>
 </p>
+
+<p align="center">Open to junior and part-time backend roles.</p>
 
 ---
 
