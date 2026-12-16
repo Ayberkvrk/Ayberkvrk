@@ -36,9 +36,9 @@
 
 ## 📌 Selected Projects
 
-- [Zippey](https://zippey.vercel.app) — Website speed & security checker with a score out of 100, paid full reports and a directory of 29,000+ companies. FastAPI, Supabase, Docker. [Live site](https://zippey.vercel.app)
-- [db-pool-autoscaling-demo](https://github.com/Ayberkvrk/db-pool-autoscaling-demo) — FastAPI service that starts a second backend when its PostgreSQL pool fills up. Raised throughput from 97 to 204 req/s in a load test. FastAPI, SQLAlchemy, PostgreSQL, Docker.
-- [odak-task-manager](https://github.com/Ayberkvrk/odak-task-manager) — Full-stack task manager with accounts, categories, reminders and PWA support, covered by 21 API tests. Node.js, Express, Supabase.
+- [Zippey](https://zippey.vercel.app) — Live website speed & security checker with paid reports and a directory of 29,000+ companies.
+- [db-pool-autoscaling-demo](https://github.com/Ayberkvrk/db-pool-autoscaling-demo) — FastAPI service that autoscales backends when its PostgreSQL pool fills up (97 → 204 req/s in a load test).
+- [odak-task-manager](https://github.com/Ayberkvrk/odak-task-manager) — Full-stack task manager with accounts, reminders and PWA support, covered by 21 API tests.
 
 ## 💼 Experience & Focus
 
