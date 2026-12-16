@@ -5,28 +5,14 @@
 <p align="center">
   <a href="https://www.linkedin.com/in/ayberkkivrak">LinkedIn</a> ·
   <a href="mailto:ayberk_kivrak@hotmail.com">Email</a> ·
-  <a href="https://github.com/Ayberkvrk?tab=repositories">Projects</a>
+  <a href="https://github.com/Ayberkvrk?tab=repositories">Repositories</a>
+</p>
+
+<p align="center">
+  I build backend services and make sure they hold up: automated tests, CI on every push and load tests with real numbers.
 </p>
 
 ---
-
-## 🚀 About me
-
-- 🎓 Computer Programming student at Isparta University of Applied Sciences
-- 🎮 Built small games with C# and Unity in school and in my own time
-
-## 💼 Experience
-
-**Software Development Intern** · Software company
-
-Worked on backend and web projects. Two of the projects I built there are public:
-
-- **[db-pool-autoscaling-demo](https://github.com/Ayberkvrk/db-pool-autoscaling-demo)** — FastAPI service that watches its PostgreSQL connection pool and starts a second backend under load. Doubled throughput (97 → 204 req/s) in a load test. I later added a pytest suite, ruff and CI.
-- **[odak-task-manager](https://github.com/Ayberkvrk/odak-task-manager)** — Full-stack task manager with accounts, categories, reminders and PWA support. Node.js, Express and Supabase. I later added API tests and CI.
-
-**[Zippey](https://zippey.vercel.app)** · Co-developer, with Fatime Gürdal
-
-- Website speed and security checker, live at [zippey.vercel.app](https://zippey.vercel.app). Built with FastAPI, Supabase and Docker (private repository).
 
 ## 🛠️ Tech
 
@@ -42,3 +28,38 @@ Worked on backend and web projects. Two of the projects I built there are public
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
+
+## 📂 Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Ayberkvrk/db-pool-autoscaling-demo">db-pool-autoscaling-demo</a></h3>
+      <a href="https://github.com/Ayberkvrk/db-pool-autoscaling-demo/actions/workflows/tests.yml"><img src="https://github.com/Ayberkvrk/db-pool-autoscaling-demo/actions/workflows/tests.yml/badge.svg" alt="tests" /></a>
+      <p>FastAPI service that watches its PostgreSQL connection pool and starts a second backend when the pool fills up.</p>
+      <p><b>97 → 204 req/s</b> and p95 latency <b>364 → 202 ms</b> in a load test · 23 tests</p>
+      <sub>FastAPI · SQLAlchemy · PostgreSQL · Docker · pytest · ruff</sub>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/Ayberkvrk/odak-task-manager">odak-task-manager</a></h3>
+      <a href="https://github.com/Ayberkvrk/odak-task-manager/actions/workflows/tests.yml"><img src="https://github.com/Ayberkvrk/odak-task-manager/actions/workflows/tests.yml/badge.svg" alt="tests" /></a>
+      <p>Full-stack task manager with accounts, categories, due dates, reminders and PWA support.</p>
+      <p>Every query scoped to the signed-in user · <b>21 API tests</b></p>
+      <sub>Node.js · Express · Supabase · Docker · node:test</sub>
+    </td>
+  </tr>
+</table>
+
+**[Zippey](https://zippey.vercel.app)** — website speed and security checker, co-developed with Fatime Gürdal. Live at [zippey.vercel.app](https://zippey.vercel.app) · FastAPI · Supabase · Docker (private repository)
+
+## 💼 Experience
+
+**Software Development Intern** · Software company
+
+- Worked on backend and web projects.
+- Built the first versions of db-pool-autoscaling-demo and odak-task-manager there. I later added the tests, CI and load test results shown above.
+
+## 🎓 About me
+
+- Computer Programming student at Isparta University of Applied Sciences
+- Built small games with C# and Unity in school and in my own time
