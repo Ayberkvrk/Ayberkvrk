@@ -31,6 +31,16 @@
 
 ## 📂 Projects
 
+### [Zippey](https://zippey.vercel.app) · website security & speed checker
+
+<a href="https://zippey.vercel.app"><img src="assets/zippey.png" alt="Zippey home page" width="100%" /></a>
+
+Paste any website address and Zippey checks its response time, certificate, TLS version and five security headers in about ten seconds, then returns a score out of 100 and a ranked list of what to fix first.
+
+- Live in production at [zippey.vercel.app](https://zippey.vercel.app), with paid full reports and a directory of 29,000+ software companies
+- English and Turkish interface
+- Built in a two-person team, with the work split evenly · FastAPI · Supabase · Docker
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -50,14 +60,12 @@
   </tr>
 </table>
 
-**[Zippey](https://zippey.vercel.app)** — website speed and security checker, co-developed with Fatime Gürdal. Live at [zippey.vercel.app](https://zippey.vercel.app) · FastAPI · Supabase · Docker (private repository)
-
 ## 💼 Experience
 
 **Software Development Intern** · Software company
 
 - Worked on backend and web projects.
-- Built the first versions of db-pool-autoscaling-demo and odak-task-manager there. I later added the tests, CI and load test results shown above.
+- Built the first versions of db-pool-autoscaling-demo and odak-task-manager there. I later added the tests, CI and load test results shown in the project cards.
 
 ## 🎓 About me
 
