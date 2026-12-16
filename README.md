@@ -8,20 +8,16 @@
   <a href="https://github.com/Ayberkvrk?tab=repositories">Repositories</a>
 </p>
 
-<p align="center">
-  I build REST APIs and web services with Python and FastAPI, backed by PostgreSQL and Supabase and deployed with Docker.<br/>
-  Open to <b>junior</b> and <b>part-time</b> backend roles.
-</p>
+<p align="center">Open to junior and part-time backend roles.</p>
 
 ---
 
 ## 🎓 About me
 
-I'm a Computer Programming student at Isparta University of Applied Sciences, focused on backend development. Most of my work is in Python and FastAPI: designing REST APIs, modelling data in PostgreSQL and Supabase, and running services in Docker.
-
-I co-developed **Zippey**, a website security and speed checker that is live with paid reports. My projects come with automated tests and CI on every push, and with load tests where performance matters.
-
-I have also built small games with C# and Unity.
+- Computer Programming student at Isparta University of Applied Sciences
+- Building backend services and APIs with Python and FastAPI
+- Co-developed **Zippey**, a website security and speed checker
+- Also built small games with C# and Unity
 
 ## 💼 Experience
 
