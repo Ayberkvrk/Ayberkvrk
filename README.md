@@ -12,6 +12,20 @@
 
 ---
 
+## 🎓 About me
+
+- Computer Programming student at Isparta University of Applied Sciences
+- Focused on backend development with Python and FastAPI
+- Co-built **Zippey**, a website security and speed checker that is live in production
+- Built small games with C# and Unity in school and in my own time
+
+## 💼 Experience
+
+**Software Development Intern** · Software company
+
+- Worked on backend and web projects
+- Built the first versions of db-pool-autoscaling-demo and odak-task-manager there, then added tests, CI and load test results
+
 ## 🛠️ Tech
 
 <p>
@@ -27,44 +41,8 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
-## 📂 Projects
+## 📂 Selected Projects
 
-<table>
-  <tr>
-    <td colspan="2" valign="top">
-      <h3><a href="https://zippey.vercel.app">Zippey</a> · website security & speed checker</h3>
-      <a href="https://zippey.vercel.app"><img src="https://img.shields.io/website?url=https%3A%2F%2Fzippey.vercel.app&label=zippey.vercel.app&up_message=live&down_message=down" alt="live" /></a>
-      <p>Paste any website address and Zippey checks its response time, certificate, TLS version and five security headers in about ten seconds, then returns a score out of 100 and a ranked list of what to fix first.</p>
-      <p><b>Live in production</b> with paid full reports and a directory of <b>29,000+ software companies</b> · English and Turkish · built in a two-person team</p>
-      <sub>FastAPI · Supabase · Docker</sub>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ayberkvrk/db-pool-autoscaling-demo">db-pool-autoscaling-demo</a></h3>
-      <a href="https://github.com/Ayberkvrk/db-pool-autoscaling-demo/actions/workflows/tests.yml"><img src="https://github.com/Ayberkvrk/db-pool-autoscaling-demo/actions/workflows/tests.yml/badge.svg" alt="tests" /></a>
-      <p>FastAPI service that watches its PostgreSQL connection pool and starts a second backend when the pool fills up.</p>
-      <p><b>97 → 204 req/s</b> and p95 latency <b>364 → 202 ms</b> in a load test · 23 tests</p>
-      <sub>FastAPI · SQLAlchemy · PostgreSQL · Docker · pytest · ruff</sub>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/Ayberkvrk/odak-task-manager">odak-task-manager</a></h3>
-      <a href="https://github.com/Ayberkvrk/odak-task-manager/actions/workflows/tests.yml"><img src="https://github.com/Ayberkvrk/odak-task-manager/actions/workflows/tests.yml/badge.svg" alt="tests" /></a>
-      <p>Full-stack task manager with accounts, categories, due dates, reminders and PWA support.</p>
-      <p>Every query scoped to the signed-in user · <b>21 API tests</b></p>
-      <sub>Node.js · Express · Supabase · Docker · node:test</sub>
-    </td>
-  </tr>
-</table>
-
-## 💼 Experience
-
-**Software Development Intern** · Software company
-
-- Worked on backend and web projects.
-- Built the first versions of db-pool-autoscaling-demo and odak-task-manager there. I later added the tests, CI and load test results shown in the project cards.
-
-## 🎓 About me
-
-- Computer Programming student at Isparta University of Applied Sciences
-- Built small games with C# and Unity in school and in my own time
+- **[Zippey](https://zippey.vercel.app)** — Website security and speed checker with a score out of 100, paid full reports and a directory of 29,000+ companies. Live in production.
+- **[db-pool-autoscaling-demo](https://github.com/Ayberkvrk/db-pool-autoscaling-demo)** — FastAPI service that starts a second backend when its PostgreSQL pool fills up. Doubled throughput in a load test (97 → 204 req/s).
+- **[odak-task-manager](https://github.com/Ayberkvrk/odak-task-manager)** — Full-stack task manager with accounts, reminders and PWA support, covered by 21 API tests.
