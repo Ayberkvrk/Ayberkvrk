@@ -32,15 +32,13 @@
   <img src="https://img.shields.io/badge/pytest-0A9EDC?style=for-the-badge&logo=pytest&logoColor=white" alt="pytest" />
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
-  <img src="https://img.shields.io/badge/C%23-512BD4?style=for-the-badge&logo=dotnet&logoColor=white" alt="C#" />
-  <img src="https://img.shields.io/badge/Unity-000000?style=for-the-badge&logo=unity&logoColor=white" alt="Unity" />
 </p>
 
 ## 📂 Projects
 
 | Project | What it is | Stack |
 |---|---|---|
-| [db-pool-autoscaling-demo](https://github.com/Ayberkvrk/db-pool-autoscaling-demo) | Watches a database connection pool and scales backends behind a load balancer. Tested with pytest and GitHub Actions | FastAPI · SQLAlchemy · PostgreSQL · Docker · pytest |
+| [db-pool-autoscaling-demo](https://github.com/Ayberkvrk/db-pool-autoscaling-demo) | Watches a database connection pool and starts a second backend under load. Doubled throughput (97 → 204 req/s) in a load test. Tested with pytest, ruff and GitHub Actions | FastAPI · SQLAlchemy · PostgreSQL · Docker · pytest |
 | [odak-task-manager](https://github.com/Ayberkvrk/odak-task-manager) | Full-stack task manager with accounts, categories, reminders and PWA support. API tests run in CI | Node.js · Express · Supabase · Docker |
 | [Zippey](https://zippey.vercel.app) | Website speed and security checker (private repository) | FastAPI · Supabase · Docker |
 
