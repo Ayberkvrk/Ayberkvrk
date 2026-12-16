@@ -3,32 +3,30 @@
 <h3 align="center">Computer Programming Student | Backend Developer</h3>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/ayberkkivrak">LinkedIn</a> ·
-  <a href="mailto:ayberk_kivrak@hotmail.com">Email</a> ·
-  <a href="https://github.com/Ayberkvrk?tab=repositories">Repositories</a>
+  <a href="https://www.linkedin.com/in/ayberkkivrak"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:ayberk_kivrak@hotmail.com"><img src="https://img.shields.io/badge/Email-0078D4?style=for-the-badge&logo=maildotru&logoColor=white" alt="Email" /></a>
+  <img src="https://img.shields.io/badge/Open_to-junior_%26_part--time_roles-2ea44f?style=for-the-badge" alt="Open to junior and part-time roles" />
 </p>
-
-<p align="center">Open to junior and part-time backend roles.</p>
 
 ---
 
 ## 🎓 About me
 
-- Computer Programming student at Isparta University of Applied Sciences
-- Building backend services and APIs with Python and FastAPI
-- Co-developed **Zippey**, a website security and speed checker
-- Also built small games with C# and Unity
+- 🎓 Computer Programming · Isparta University of Applied Sciences
+- ⚙️ Backend development with Python & FastAPI
+- 🔐 Co-developed **Zippey**, a website security & speed checker
+- 🎮 Small games with C# & Unity
 
 ## 💼 Experience
 
 **Software Development Intern** · Software company
 
 - Worked on backend and web projects
-- Built the first versions of db-pool-autoscaling-demo and odak-task-manager there, then added tests, CI and load test results
+- Built the first versions of db-pool-autoscaling-demo and odak-task-manager
 
 ## 🛠️ Tech
 
-<p>
+<p align="center">
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
@@ -43,6 +41,25 @@
 
 ## 📂 Selected Projects
 
-- **[Zippey](https://zippey.vercel.app)** — Website security and speed checker with a score out of 100, paid full reports and a directory of 29,000+ companies. Live in production.
-- **[db-pool-autoscaling-demo](https://github.com/Ayberkvrk/db-pool-autoscaling-demo)** — FastAPI service that starts a second backend when its PostgreSQL pool fills up. Doubled throughput in a load test (97 → 204 req/s).
-- **[odak-task-manager](https://github.com/Ayberkvrk/odak-task-manager)** — Full-stack task manager with accounts, reminders and PWA support, covered by 21 API tests.
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <h4>🔐 <a href="https://zippey.vercel.app">Zippey</a></h4>
+      Website security & speed checker<br/>
+      <b>Live</b> · 29,000+ companies<br/><br/>
+      <sub>FastAPI · Supabase · Docker</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4>⚡ <a href="https://github.com/Ayberkvrk/db-pool-autoscaling-demo">db-pool-autoscaling-demo</a></h4>
+      Autoscaling FastAPI backends<br/>
+      <b>97 → 204 req/s</b> in a load test<br/><br/>
+      <sub>FastAPI · PostgreSQL · Docker</sub>
+    </td>
+    <td width="33%" valign="top">
+      <h4>✅ <a href="https://github.com/Ayberkvrk/odak-task-manager">odak-task-manager</a></h4>
+      Full-stack task manager<br/>
+      <b>21 API tests</b> · PWA<br/><br/>
+      <sub>Node.js · Express · Supabase</sub>
+    </td>
+  </tr>
+</table>
