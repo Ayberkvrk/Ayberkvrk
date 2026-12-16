@@ -8,16 +8,25 @@
   <a href="https://github.com/Ayberkvrk?tab=repositories">Projects</a>
 </p>
 
-<p align="center">Open to <b>junior</b> and <b>part-time</b> backend opportunities.</p>
-
 ---
 
 ## 🚀 About me
 
 - 🎓 Computer Programming student at Isparta University of Applied Sciences
-- 💼 Completed a software development internship working on backend and web projects
-- 🤝 Co-developed [Zippey](https://zippey.vercel.app), a website speed and security checker, with Fatime Gürdal
-- 🎮 Also experienced with C# and Unity
+- 🎮 Built small games with C# and Unity in school and in my own time
+
+## 💼 Experience
+
+**Software Development Intern** · Software company
+
+Worked on backend and web projects. Two of the projects I built there are public:
+
+- **[db-pool-autoscaling-demo](https://github.com/Ayberkvrk/db-pool-autoscaling-demo)** — FastAPI service that watches its PostgreSQL connection pool and starts a second backend under load. Doubled throughput (97 → 204 req/s) in a load test. I later added a pytest suite, ruff and CI.
+- **[odak-task-manager](https://github.com/Ayberkvrk/odak-task-manager)** — Full-stack task manager with accounts, categories, reminders and PWA support. Node.js, Express and Supabase. I later added API tests and CI.
+
+**[Zippey](https://zippey.vercel.app)** · Co-developer, with Fatime Gürdal
+
+- Website speed and security checker, live at [zippey.vercel.app](https://zippey.vercel.app). Built with FastAPI, Supabase and Docker (private repository).
 
 ## 🛠️ Tech
 
@@ -33,14 +42,3 @@
   <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" />
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
-
-## 📂 Projects
-
-- **[db-pool-autoscaling-demo](https://github.com/Ayberkvrk/db-pool-autoscaling-demo)** — FastAPI service that watches its PostgreSQL connection pool and starts a second backend under load. Doubled throughput (97 → 204 req/s) in a load test. Tested with pytest, ruff and GitHub Actions.
-- **[odak-task-manager](https://github.com/Ayberkvrk/odak-task-manager)** — Full-stack task manager with accounts, categories, reminders and PWA support. Node.js, Express and Supabase, with API tests in CI.
-- **[Zippey](https://zippey.vercel.app)** — Website speed and security checker built with FastAPI, Supabase and Docker (private repository).
-
-## 📚 Currently learning
-
-- Writing better automated tests (pytest, Node test runner) and running them in CI
-- Designing clean REST APIs
