@@ -10,23 +10,16 @@
 
 ---
 
-## 🎓 About me
+## 🚀 About Me
 
-- 🎓 Computer Programming · Isparta University of Applied Sciences
-- ⚙️ Backend development with Python & FastAPI
-- 🔐 Co-developed **Zippey**, a website security & speed checker
-- 🎮 Small games with C# & Unity
+- 💻 Computer programming student developing backend services and REST APIs.
+- ⚙️ Building projects with Python, FastAPI, PostgreSQL and Docker.
+- 🧪 Adding automated tests and CI to every project I publish.
+- 🎮 Also built small games with C# and Unity.
 
-## 💼 Experience
+## 🛠️ Technologies & Tools
 
-**Software Development Intern** · Software company
-
-- Worked on backend and web projects
-- Built the first versions of db-pool-autoscaling-demo and odak-task-manager
-
-## 🛠️ Tech
-
-<p align="center">
+<p>
   <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
   <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" />
   <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=for-the-badge&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
@@ -39,27 +32,13 @@
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
 </p>
 
-## 📂 Selected Projects
+## 📌 Selected Projects
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h4>🔐 <a href="https://zippey.vercel.app">Zippey</a></h4>
-      Website security & speed checker<br/>
-      <b>Live</b> · 29,000+ companies<br/><br/>
-      <sub>FastAPI · Supabase · Docker</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h4>⚡ <a href="https://github.com/Ayberkvrk/db-pool-autoscaling-demo">db-pool-autoscaling-demo</a></h4>
-      Autoscaling FastAPI backends<br/>
-      <b>97 → 204 req/s</b> in a load test<br/><br/>
-      <sub>FastAPI · PostgreSQL · Docker</sub>
-    </td>
-    <td width="33%" valign="top">
-      <h4>✅ <a href="https://github.com/Ayberkvrk/odak-task-manager">odak-task-manager</a></h4>
-      Full-stack task manager<br/>
-      <b>21 API tests</b> · PWA<br/><br/>
-      <sub>Node.js · Express · Supabase</sub>
-    </td>
-  </tr>
-</table>
+- [Zippey](https://zippey.vercel.app) — Website speed & security checker with a score out of 100, paid full reports and a directory of 29,000+ companies. FastAPI, Supabase, Docker. [Live site](https://zippey.vercel.app)
+- [db-pool-autoscaling-demo](https://github.com/Ayberkvrk/db-pool-autoscaling-demo) — FastAPI service that starts a second backend when its PostgreSQL pool fills up. Raised throughput from 97 to 204 req/s in a load test. FastAPI, SQLAlchemy, PostgreSQL, Docker.
+- [odak-task-manager](https://github.com/Ayberkvrk/odak-task-manager) — Full-stack task manager with accounts, categories, reminders and PWA support, covered by 21 API tests. Node.js, Express, Supabase.
+
+## 💼 Experience & Focus
+
+- 🔷 **Internship:** Software development intern at a software company, working on backend and web projects.
+- 🔷 **Core Focus Areas:** REST API development, database design, automated testing and deploying with Docker.
