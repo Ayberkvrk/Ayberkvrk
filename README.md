@@ -36,18 +36,11 @@
 
 ## 📂 Projects
 
-| Project | What it is | Stack |
-|---|---|---|
-| [db-pool-autoscaling-demo](https://github.com/Ayberkvrk/db-pool-autoscaling-demo) | Watches a database connection pool and starts a second backend under load. Doubled throughput (97 → 204 req/s) in a load test. Tested with pytest, ruff and GitHub Actions | FastAPI · SQLAlchemy · PostgreSQL · Docker · pytest |
-| [odak-task-manager](https://github.com/Ayberkvrk/odak-task-manager) | Full-stack task manager with accounts, categories, reminders and PWA support. API tests run in CI | Node.js · Express · Supabase · Docker |
-| [Zippey](https://zippey.vercel.app) | Website speed and security checker (private repository) | FastAPI · Supabase · Docker |
+- **[db-pool-autoscaling-demo](https://github.com/Ayberkvrk/db-pool-autoscaling-demo)** — FastAPI service that watches its PostgreSQL connection pool and starts a second backend under load. Doubled throughput (97 → 204 req/s) in a load test. Tested with pytest, ruff and GitHub Actions.
+- **[odak-task-manager](https://github.com/Ayberkvrk/odak-task-manager)** — Full-stack task manager with accounts, categories, reminders and PWA support. Node.js, Express and Supabase, with API tests in CI.
+- **[Zippey](https://zippey.vercel.app)** — Website speed and security checker built with FastAPI, Supabase and Docker (private repository).
 
 ## 📚 Currently learning
 
 - Writing better automated tests (pytest, Node test runner) and running them in CI
 - Designing clean REST APIs
-
-## 📫 Contact
-
-- LinkedIn: [in/ayberkkivrak](https://www.linkedin.com/in/ayberkkivrak)
-- Email: [ayberk_kivrak@hotmail.com](mailto:ayberk_kivrak@hotmail.com)
