@@ -1,6 +1,6 @@
 <h1 align="center">Hi, I'm Ayberk Kıvrak 👋</h1>
 
-<h3 align="center">Junior Backend Developer · Python & FastAPI</h3>
+<h3 align="center">Computer Programming Student | Backend Developer</h3>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/ayberkkivrak">LinkedIn</a> ·
@@ -16,7 +16,7 @@
 
 - Computer Programming student at Isparta University of Applied Sciences
 - Focused on backend development with Python and FastAPI
-- Co-built **Zippey**, a website security and speed checker that is live in production
+- Co-developed **Zippey**, a website security and speed checker
 - Built small games with C# and Unity in school and in my own time
 
 ## 💼 Experience
