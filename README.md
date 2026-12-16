@@ -31,17 +31,16 @@
 
 ## 📂 Projects
 
-### [Zippey](https://zippey.vercel.app) · website security & speed checker
-
-<a href="https://zippey.vercel.app"><img src="assets/zippey.png" alt="Zippey home page" width="100%" /></a>
-
-Paste any website address and Zippey checks its response time, certificate, TLS version and five security headers in about ten seconds, then returns a score out of 100 and a ranked list of what to fix first.
-
-- Live in production at [zippey.vercel.app](https://zippey.vercel.app), with paid full reports and a directory of 29,000+ software companies
-- English and Turkish interface
-- Built in a two-person team, with the work split evenly · FastAPI · Supabase · Docker
-
 <table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://zippey.vercel.app">Zippey</a> · website security & speed checker</h3>
+      <a href="https://zippey.vercel.app"><img src="https://img.shields.io/website?url=https%3A%2F%2Fzippey.vercel.app&label=zippey.vercel.app&up_message=live&down_message=down" alt="live" /></a>
+      <p>Paste any website address and Zippey checks its response time, certificate, TLS version and five security headers in about ten seconds, then returns a score out of 100 and a ranked list of what to fix first.</p>
+      <p><b>Live in production</b> with paid full reports and a directory of <b>29,000+ software companies</b> · English and Turkish · built in a two-person team</p>
+      <sub>FastAPI · Supabase · Docker</sub>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <h3><a href="https://github.com/Ayberkvrk/db-pool-autoscaling-demo">db-pool-autoscaling-demo</a></h3>
